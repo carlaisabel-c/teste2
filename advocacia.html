@@ -1,0 +1,708 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribunal Digital · Advocacia Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#home" class="logo-container">
+                    <svg class="logo-svg" viewBox="0 0 48 48" fill="none">
+                        <circle cx="24" cy="24" r="22" stroke="#C9A961" stroke-width="1.5" fill="none"/>
+                        <path d="M24 14 L20 26 L28 26 Z" fill="#C9A961"/>
+                        <rect x="22.5" y="26" width="3" height="8" fill="#C9A961"/>
+                        <line x1="16" y1="34" x2="32" y2="34" stroke="#C9A961" stroke-width="1.5"/>
+                    </svg>
+                    <span class="logo-text">Tribunal Digital</span>
+                </a>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-toggle">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <canvas class="hero-animation" id="heroCanvas"></canvas>
+        <div class="hero-carousel">
+            <div class="hero-slide active">
+                <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1920&q=80" alt="Advocacia Premium">
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1920&q=80" alt="Equipe Jurídica">
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1920&q=80" alt="Escritório Moderno">
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">Advocacia Premium · Est. 2015</div>
+                <h1 class="hero-title">
+                    Proteção Legal que<br>
+                    <span class="gold">Transforma Negócios</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Unimos tradição jurídica de excelência com inovação estratégica para 
+                    entregar soluções que protegem seus interesses e impulsionam resultados.
+                </p>
+                <a href="#contato" class="hero-cta">
+                    Consulta Estratégica
+                    <span>→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEMS -->
+    <section class="section problems">
+        <canvas class="section-animation" id="problemsCanvas"></canvas>
+        <div class="container">
+            <div class="section-header">
+                <div class="section-eyebrow">Desafios Jurídicos</div>
+                <h2 class="section-title">Problemas que nossos clientes enfrentam</h2>
+            </div>
+            <div class="carousel-wrapper">
+                <div class="problems-grid carousel-container" id="problemsCarousel">
+                    <div class="problem-card">
+                        <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=800&q=80" alt="Background jurídico" class="card-bg-image">
+                        <div class="problem-card-content">
+                            <div class="problem-icon-container">
+                                <svg viewBox="0 0 70 70" fill="none">
+                                    <path d="M35 10 L45 25 L60 25 L50 35 L55 50 L35 40 L15 50 L20 35 L10 25 L25 25 Z" 
+                                          stroke="#C9A961" stroke-width="1.5" fill="none"/>
+                                    <path d="M25 35 L35 40 L45 35 M30 43 L35 45 L40 43" 
+                                          stroke="#2C2C2C" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="problem-title">Processos Trabalhistas Recorrentes</h3>
+                            <p class="problem-text">
+                                Passivos trabalhistas acumulados, gestão inadequada de demissões e falta de 
+                                compliance interno geram custos imprevistos e prejudicam a reputação empresarial.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="problem-card">
+                        <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=800&q=80" alt="Background jurídico" class="card-bg-image">
+                        <div class="problem-card-content">
+                            <div class="problem-icon-container">
+                                <svg viewBox="0 0 70 70" fill="none">
+                                    <rect x="15" y="20" width="40" height="35" stroke="#C9A961" stroke-width="1.5" fill="none"/>
+                                    <path d="M22 20 L22 12 L48 12 L48 20" stroke="#2C2C2C" stroke-width="1.5"/>
+                                    <line x1="22" y1="30" x2="48" y2="30" stroke="#C9A961" stroke-width="1.5"/>
+                                    <line x1="22" y1="38" x2="42" y2="38" stroke="#C9A961" stroke-width="1"/>
+                                    <line x1="22" y1="45" x2="38" y2="45" stroke="#C9A961" stroke-width="1"/>
+                                    <circle cx="52" cy="50" r="8" fill="#2C2C2C"/>
+                                    <path d="M52 46 L52 54 M48 50 L56 50" stroke="#C9A961" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <h3 class="problem-title">Contratos Mal Elaborados</h3>
+                            <p class="problem-text">
+                                Contratos genéricos sem cláusulas de proteção adequadas expõem a empresa a 
+                                disputas judiciais prolongadas, prejuízos financeiros e perda de oportunidades.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="problem-card">
+                        <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=800&q=80" alt="Background jurídico" class="card-bg-image">
+                        <div class="problem-card-content">
+                            <div class="problem-icon-container">
+                                <svg viewBox="0 0 70 70" fill="none">
+                                    <circle cx="35" cy="35" r="24" stroke="#C9A961" stroke-width="1.5" fill="none"/>
+                                    <path d="M35 20 L35 35 L46 42" stroke="#2C2C2C" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M30 10 L35 5 L40 10" stroke="#C9A961" stroke-width="1.5" 
+                                          stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                                    <circle cx="35" cy="35" r="3" fill="#2C2C2C"/>
+                                </svg>
+                            </div>
+                            <h3 class="problem-title">Falta de Planejamento Preventivo</h3>
+                            <p class="problem-text">
+                                Ausência de assessoria jurídica estratégica leva a decisões reativas e custosas, 
+                                com multas regulatórias e crises que poderiam ter sido evitadas.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn carousel-prev" data-carousel="problemsCarousel">‹</button>
+                    <button class="carousel-btn carousel-next" data-carousel="problemsCarousel">›</button>
+                </div>
+                <div class="carousel-indicators" data-carousel="problemsCarousel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="sobre" class="section about">
+        <canvas class="section-animation" id="aboutCanvas"></canvas>
+        <div class="container">
+            <div class="section-header">
+                <div class="section-eyebrow">Sobre Nós</div>
+                <h2 class="section-title">Uma década transformando empresas</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text-content">
+                    <h3>Tradição e Inovação</h3>
+                    <p>
+                        Fundado em 2015 por advogados egressos de escritórios internacionais de elite, 
+                        o Tribunal Digital nasceu da visão de criar um modelo de advocacia que unisse 
+                        a solidez jurídica tradicional com metodologias inovadoras de gestão e tecnologia.
+                    </p>
+                    <p>
+                        Nossa equipe multidisciplinar combina especialistas em direito empresarial, 
+                        tributário, trabalhista e digital, com consultores de negócios e analistas de 
+                        dados, criando soluções jurídicas que vão além do cumprimento legal.
+                    </p>
+                </div>
+                <div class="about-image-container">
+                    <img src="https://images.unsplash.com/photo-1505663912202-ac22d4cb3707?w=800&q=85" 
+                         alt="Biblioteca Jurídica Clássica com livros de direito" 
+                         class="about-image">
+                    <div class="about-image-overlay">
+                        <p>Excelência Jurídica Fundamentada em Conhecimento e Experiência</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- DIFFERENTIALS -->
+    <section class="section differentials">
+        <canvas class="section-animation" id="differentialsCanvas"></canvas>
+        <div class="container">
+            <div class="differentials-wrapper">
+                <!-- Coluna Esquerda - Animação -->
+                <div class="differentials-visual">
+                    <!-- Título fixo no topo -->
+                    <div class="diff-title-container">
+                        <h2 class="diff-main-title">
+                            <span class="diff-title-light">Nossos</span>
+                            <span class="diff-title-gold">Diferenciais</span>
+                        </h2>
+                        <div class="diff-title-divider"></div>
+                    </div>
+
+                    <!-- Área de animação com ícones e textos rotativos -->
+                    <div class="scale-animation-container">
+                        <div class="scale-icons-orbit">
+                            <div class="scale-icon-item" data-index="0">
+                                <svg viewBox="0 0 48 48" fill="none">
+                                    <path d="M24 8 L20 20 L32 20 Z" fill="#C9A961"/>
+                                    <rect x="22" y="20" width="4" height="12" fill="#C9A961"/>
+                                    <line x1="14" y1="32" x2="34" y2="32" stroke="#C9A961" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="scale-icon-item" data-index="1">
+                                <svg viewBox="0 0 48 48" fill="none">
+                                    <path d="M24 6 L12 12 L12 24 Q12 36 24 42 Q36 36 36 24 L36 12 Z" stroke="#C9A961" stroke-width="2" fill="none"/>
+                                    <path d="M18 24 L22 28 L30 18" stroke="#C9A961" stroke-width="2" fill="none"/>
+                                </svg>
+                            </div>
+                            <div class="scale-icon-item" data-index="2">
+                                <svg viewBox="0 0 48 48" fill="none">
+                                    <path d="M24 8 L38 24 L24 24 L24 40 L10 24 L24 24 Z" fill="#C9A961"/>
+                                </svg>
+                            </div>
+                            <div class="scale-icon-item" data-index="3">
+                                <svg viewBox="0 0 48 48" fill="none">
+                                    <path d="M24 6 L30 18 L42 20 L33 29 L35 42 L24 36 L13 42 L15 29 L6 20 L18 18 Z" stroke="#C9A961" stroke-width="2" fill="none"/>
+                                </svg>
+                            </div>
+                            <div class="scale-icon-item" data-index="4">
+                                <svg viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="18" r="8" stroke="#C9A961" stroke-width="2" fill="none"/>
+                                    <path d="M12 38 Q12 28 24 28 Q36 28 36 38" stroke="#C9A961" stroke-width="2" fill="none"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Textos rotativos no centro -->
+                        <div class="rotating-texts-center">
+                            <div class="rotating-text-item active">
+                                <span class="rotating-first-word">Excelência</span>
+                                <span class="rotating-second-word">Jurídica</span>
+                            </div>
+                            <div class="rotating-text-item">
+                                <span class="rotating-first-word">Estratégia</span>
+                                <span class="rotating-second-word">Inteligente</span>
+                            </div>
+                            <div class="rotating-text-item">
+                                <span class="rotating-first-word">Segurança</span>
+                                <span class="rotating-second-word">Total</span>
+                            </div>
+                            <div class="rotating-text-item">
+                                <span class="rotating-first-word">Agilidade e</span>
+                                <span class="rotating-second-word">Precisão</span>
+                            </div>
+                            <div class="rotating-text-item">
+                                <span class="rotating-first-word">Atendimento</span>
+                                <span class="rotating-second-word">Premium</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Indicadores -->
+                    <div class="diff-indicators">
+                        <span class="diff-indicator active"></span>
+                        <span class="diff-indicator"></span>
+                        <span class="diff-indicator"></span>
+                        <span class="diff-indicator"></span>
+                        <span class="diff-indicator"></span>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita - Conteúdo -->
+                <div class="differentials-content">
+                    <div class="content-header">
+                        <h2 class="content-title">
+                            <span class="title-light">Compromisso com a</span>
+                            <span class="title-bold">Excelência</span>
+                        </h2>
+                        <div class="title-divider"></div>
+                    </div>
+                    
+                    <p class="content-description">
+                        Atuamos com rigor técnico e visão estratégica, oferecendo soluções jurídicas 
+                        que protegem interesses e constroem resultados sustentáveis. Cada caso é 
+                        tratado com dedicação absoluta e compromisso ético.
+                    </p>
+
+                    <div class="commitment-cards">
+                        <div class="commitment-card">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 32 32" fill="none">
+                                    <circle cx="16" cy="16" r="6" stroke="#C9A961" stroke-width="1.5" fill="none"/>
+                                    <path d="M16 4 L16 10 M16 22 L16 28 M4 16 L10 16 M22 16 L28 16" stroke="#C9A961" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                            <div class="card-text">
+                                <h3>Atuação Estratégica</h3>
+                                <p>Soluções jurídicas personalizadas que antecipam desafios e maximizam resultados.</p>
+                            </div>
+                        </div>
+
+                        <div class="commitment-card">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 32 32" fill="none">
+                                    <circle cx="16" cy="16" r="12" stroke="#C9A961" stroke-width="1.5" fill="none"/>
+                                    <circle cx="16" cy="16" r="4" fill="#C9A961"/>
+                                </svg>
+                            </div>
+                            <div class="card-text">
+                                <h3>Transparência Jurídica</h3>
+                                <p>Comunicação clara e objetiva em todas as etapas do processo.</p>
+                            </div>
+                        </div>
+
+                        <div class="commitment-card">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 32 32" fill="none">
+                                    <path d="M8 16 L14 22 L24 10" stroke="#C9A961" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                                    <circle cx="16" cy="16" r="12" stroke="#C9A961" stroke-width="1.5" fill="none"/>
+                                </svg>
+                            </div>
+                            <div class="card-text">
+                                <h3>Acompanhamento Personalizado</h3>
+                                <p>Atendimento dedicado com foco nas necessidades específicas de cada cliente.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="section blog">
+        <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=800&q=80" alt="Background jurídico" class="section-bg-image">
+        <canvas class="section-animation" id="blogCanvas"></canvas>
+        <div class="container">
+            <div class="section-header">
+                <div class="section-eyebrow">Conhecimento Jurídico</div>
+                <h2 class="section-title">Insights e Tendências</h2>
+            </div>
+            <div class="carousel-wrapper">
+                <div class="blog-grid carousel-container" id="blogCarousel">
+                    <article class="blog-card">
+                        <div class="blog-image-container">
+                            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=80" alt="LGPD" class="blog-image">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-category">Direito Digital</div>
+                            <h3 class="blog-title">LGPD 2025: Novas Diretrizes e Multas</h3>
+                            <p class="blog-excerpt">
+                                A Autoridade Nacional de Proteção de Dados intensifica fiscalização. 
+                                Descubra as mudanças que sua empresa precisa implementar agora.
+                            </p>
+                            <a href="#" class="blog-link">Ler artigo completo →</a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-image-container">
+                            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80" alt="Reforma Tributária" class="blog-image">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-category">Tributário</div>
+                            <h3 class="blog-title">Reforma Tributária: Impactos Práticos</h3>
+                            <p class="blog-excerpt">
+                                Análise detalhada das mudanças tributárias e estratégias para 
+                                minimizar impactos e maximizar oportunidades fiscais.
+                            </p>
+                            <a href="#" class="blog-link">Ler artigo completo →</a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-image-container">
+                            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&q=80" alt="Contratos" class="blog-image">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-category">Empresarial</div>
+                            <h3 class="blog-title">Cláusulas Essenciais em Contratos B2B</h3>
+                            <p class="blog-excerpt">
+                                As 10 cláusulas que todo empresário deve exigir em contratos 
+                                comerciais para proteger seu negócio de disputas judiciais.
+                            </p>
+                            <a href="#" class="blog-link">Ler artigo completo →</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn carousel-prev" data-carousel="blogCarousel">‹</button>
+                    <button class="carousel-btn carousel-next" data-carousel="blogCarousel">›</button>
+                </div>
+                <div class="carousel-indicators" data-carousel="blogCarousel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials">
+        <canvas class="section-animation" id="testimonialsCanvas"></canvas>
+        <div class="container">
+            <div class="section-header">
+                <div class="section-eyebrow">Depoimentos</div>
+                <h2 class="section-title">O que nossos clientes dizem</h2>
+                <p class="section-subtitle">
+                    Resultados reais de empresários que transformaram seus negócios com 
+                    nossa assessoria jurídica estratégica.
+                </p>
+            </div>
+            <div class="carousel-wrapper">
+                <div class="testimonials-grid carousel-container" id="testimonialsCarousel">
+                    <div class="testimonial-card">
+                        <svg class="testimonial-quote-icon" viewBox="0 0 48 48" fill="none">
+                            <path d="M8 28 Q8 16 16 12 L14 16 Q10 19 10 28 Z M26 28 Q26 16 34 12 L32 16 Q28 19 28 28 Z" 
+                                  fill="#C9A961" opacity="0.4"/>
+                        </svg>
+                        <p class="testimonial-text">
+                            "O Tribunal Digital não apenas resolveu nossos problemas jurídicos, mas criou 
+                            um sistema preventivo que reduziu nossos custos legais em 60% no primeiro ano. 
+                            A expertise da equipe é incomparável."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&q=80" alt="Carlos Mendes" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Carlos Mendes</h4>
+                                <p>CEO, TechStart Solutions</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <svg class="testimonial-quote-icon" viewBox="0 0 48 48" fill="none">
+                            <path d="M8 28 Q8 16 16 12 L14 16 Q10 19 10 28 Z M26 28 Q26 16 34 12 L32 16 Q28 19 28 28 Z" 
+                                  fill="#C9A961" opacity="0.4"/>
+                        </svg>
+                        <p class="testimonial-text">
+                            "Após anos lidando com processos trabalhistas, o Tribunal Digital implementou 
+                            uma estratégia de compliance que zerou nossos passivos. O ROI foi imediato e 
+                            a tranquilidade, inestimável."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&q=80" alt="Marina Silva" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Marina Silva</h4>
+                                <p>Diretora Jurídica, Construtora Horizonte</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <svg class="testimonial-quote-icon" viewBox="0 0 48 48" fill="none">
+                            <path d="M8 28 Q8 16 16 12 L14 16 Q10 19 10 28 Z M26 28 Q26 16 34 12 L32 16 Q28 19 28 28 Z" 
+                                  fill="#C9A961" opacity="0.4"/>
+                        </svg>
+                        <p class="testimonial-text">
+                            "A assessoria tributária salvou nossa empresa de uma autuação milionária. 
+                            A equipe identificou erros que passaram despercebidos por anos e reestruturou 
+                            completamente nossa operação fiscal."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120&q=80" alt="Roberto Costa" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Roberto Costa</h4>
+                                <p>Fundador, Grupo Invest Capital</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn carousel-prev" data-carousel="testimonialsCarousel">‹</button>
+                    <button class="carousel-btn carousel-next" data-carousel="testimonialsCarousel">›</button>
+                </div>
+                <div class="carousel-indicators" data-carousel="testimonialsCarousel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contato" class="section contact">
+        <canvas class="section-animation" id="contactCanvas"></canvas>
+        <div class="container">
+            <div class="section-header">
+                <div class="section-eyebrow">Entre em Contato</div>
+                <h2 class="section-title">Agende sua consulta estratégica</h2>
+                <p class="section-subtitle">
+                    Preencha o formulário e nossa equipe entrará em contato em até 2 horas úteis 
+                    para agendar uma análise inicial do seu caso.
+                </p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Fale Conosco</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon-container">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <circle cx="16" cy="16" r="14" stroke="#C9A961" stroke-width="1.5"/>
+                                <path d="M16 8 L16 16 L22 19" stroke="#C9A961" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h4>Horário de Atendimento</h4>
+                        <p>Segunda a Sexta: 8h às 20h<br>Sábado: 9h às 14h<br>Emergências: 24/7</p>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon-container">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <rect x="6" y="10" width="20" height="14" stroke="#C9A961" stroke-width="1.5" fill="none"/>
+                                <path d="M6 10 L16 18 L26 10" stroke="#C9A961" stroke-width="1.5" fill="none"/>
+                            </svg>
+                        </div>
+                        <h4>E-mail</h4>
+                        <p>contato@tribunaldigital.adv.br<br>emergencia@tribunaldigital.adv.br</p>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon-container">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <path d="M12 8 Q12 6 14 6 L18 6 Q20 6 20 8 L20 24 Q20 26 18 26 L14 26 Q12 26 12 24 Z" 
+                                      stroke="#C9A961" stroke-width="1.5" fill="none"/>
+                                <rect x="14" y="22" width="4" height="1.5" fill="#C9A961"/>
+                            </svg>
+                        </div>
+                        <h4>Telefone / WhatsApp</h4>
+                        <p>+55 (11) 3500-2025<br>+55 (11) 99500-2025</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=800&q=80" alt="Background jurídico" class="form-bg-image">
+                    <form>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Nome Completo</label>
+                            <input type="text" id="name" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company" class="form-label">Empresa</label>
+                            <input type="text" id="company" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">E-mail Corporativo</label>
+                            <input type="email" id="email" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Telefone</label>
+                            <input type="tel" id="phone" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="area" class="form-label">Área de Interesse</label>
+                            <select id="area" class="form-select" required>
+                                <option value="">Selecione...</option>
+                                <option value="empresarial">Direito Empresarial</option>
+                                <option value="trabalhista">Direito Trabalhista</option>
+                                <option value="tributario">Direito Tributário</option>
+                                <option value="digital">Direito Digital / LGPD</option>
+                                <option value="imobiliario">Direito Imobiliário</option>
+                                <option value="contencioso">Contencioso / Litigation</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Descreva sua necessidade</label>
+                            <textarea id="message" class="form-textarea" required></textarea>
+                        </div>
+                        <button type="submit" class="form-button">Enviar Solicitação</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq">
+        <canvas class="section-animation" id="faqCanvas"></canvas>
+        <div class="container">
+            <div class="section-header">
+                <div class="section-eyebrow">Perguntas Frequentes</div>
+                <h2 class="section-title">Dúvidas comuns sobre nossos serviços</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=800&q=80" alt="Background jurídico" class="faq-bg-image">
+                    <button class="faq-question">
+                        <span>Quanto custa uma consultoria jurídica mensal?</span>
+                        <div class="faq-icon-container">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <path d="M16 12 L16 20 M12 16 L20 16" stroke="#C9A961" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Nossos planos são personalizados conforme o porte da empresa e complexidade jurídica. 
+                            Valores começam em R$ 5.000/mês para pequenas empresas e variam conforme escopo. 
+                            Agende uma consulta inicial gratuita para receber uma proposta sob medida.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=800&q=80" alt="Background jurídico" class="faq-bg-image">
+                    <button class="faq-question">
+                        <span>Vocês atendem empresas de todo o Brasil?</span>
+                        <div class="faq-icon-container">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <path d="M16 12 L16 20 M12 16 L20 16" stroke="#C9A961" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Sim! Nossa infraestrutura digital permite atendimento remoto de alta qualidade para 
+                            todo o território nacional. Temos escritório físico em São Paulo, mas realizamos 
+                            reuniões presenciais em qualquer estado quando necessário.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=800&q=80" alt="Background jurídico" class="faq-bg-image">
+                    <button class="faq-question">
+                        <span>Qual o tempo médio para resolução de processos?</span>
+                        <div class="faq-icon-container">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <path d="M16 12 L16 20 M12 16 L20 16" stroke="#C9A961" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Varia conforme a complexidade do caso. Em média, processos trabalhistas levam 
+                            de 18 a 24 meses, tributários de 24 a 36 meses, e cíveis de 12 a 18 meses. 
+                            Nossa estratégia foca em acordos e mediação para acelerar resoluções.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=800&q=80" alt="Background jurídico" class="faq-bg-image">
+                    <button class="faq-question">
+                        <span>Oferecem garantia de resultado?</span>
+                        <div class="faq-icon-container">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <path d="M16 12 L16 20 M12 16 L20 16" stroke="#C9A961" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Por questões éticas, nenhum escritório pode garantir 100% de vitória judicial. 
+                            Porém, nossa taxa de sucesso histórica é de 95% em causas onde assumimos a defesa, 
+                            e oferecemos análise de viabilidade transparente antes de aceitar cada caso.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=800&q=80" alt="Background jurídico" class="faq-bg-image">
+                    <button class="faq-question">
+                        <span>Como funciona o atendimento emergencial 24/7?</span>
+                        <div class="faq-icon-container">
+                            <svg viewBox="0 0 32 32" fill="none">
+                                <path d="M16 12 L16 20 M12 16 L20 16" stroke="#C9A961" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Clientes com plano Premium têm acesso a nossa linha direta de emergência, 
+                            com advogados de plantão 24 horas por dia, 7 dias por semana, incluindo 
+                            feriados. Ideal para situações urgentes como prisões, bloqueios judiciais ou crises.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Tribunal Digital</h3>
+                    <p>
+                        Escritório de advocacia premium especializado em direito empresarial estratégico. 
+                        Protegemos e impulsionamos empresas através de soluções jurídicas inovadoras.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegação</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Especialidades</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Direito Empresarial</a></li>
+                        <li><a href="#">Direito Trabalhista</a></li>
+                        <li><a href="#">Direito Tributário</a></li>
+                        <li><a href="#">Direito Digital</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <ul class="footer-links">
+                        <li>Av. Faria Lima, 3500</li>
+                        <li>São Paulo - SP</li>
+                        <li>+55 (11) 3500-2025</li>
+                        <li>contato@tribunaldigital.adv.br</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Tribunal Digital. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
